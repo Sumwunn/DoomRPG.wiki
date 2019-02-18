@@ -14,9 +14,9 @@ I do ask you keep a few things in mind though, as sometimes I get a lot of repor
 * Provide as much information as you can. When/where did the bug occur? What were you doing when it happened? Can you make it happen again consistantly?
 * Are you running the latest version of the mod? Doom RPG is updated a lot, and bugs which you report could potentially be fixed in a new version which you do not have.
 * Make sure you are running the latest version of GZDoom. Older versions may not play nice with some of the newer features in the engine which are being used.
-* Check my [TODO list](https://raw.githubusercontent.com/Sumwunn/DoomRPG/master/TODO.txt) list to see if I've already got it written down.
+* Check my [TODO list](https://github.com/Sumwunn/DoomRPG/blob/master/TODO.md) list to see if I've already got it written down.
 ## I have a feature suggestion
-Cool. I'm always open to adding new features and trying to improve old ones. All I ask is that you please take a quick look at my [TODO list](https://raw.githubusercontent.com/Sumwunn/DoomRPG/master/TODO.txt) to see if I already have it written down already.
+Cool. I'm always open to adding new features and trying to improve old ones. All I ask is that you please take a quick look at my [TODO list](https://github.com/Sumwunn/DoomRPG/blob/master/TODO.md) to see if I already have it written down already.
 
 ## I get an error about an unknown sprite "MEGAA0"
 You are running Doom 1 without the compatibility patch.
