@@ -18,31 +18,31 @@ Gives you additional XP for killing monsters with higher levels.
 Reduces your XP gains on higher skill levels.
 
 ## Monster Level/Stat System
-## Monster Level System
+### Monster Level System
 Determines how monster levels are calculated.
 
 * Player Level will use your current level in the calculation.
 * Map Number will use the current map number in the calculation.
 * Both will use both your level and current map number in the calculation.
-## Monster Level Weight
+### Monster Level Weight
 Determines the multiplier used on the monster level based on your own level.
 
-## Monster Map Weight
+### Monster Map Weight
 Determines the multiplier used on the monster level baded off the current level number.
 
-## Monster Random Min/Max Multiplier
+### Monster Random Min/Max Multiplier
 Creates a randomized multiplier between min and max to apply to the monster level.
 
-## Monster Aura Curve
+### Monster Aura Curve
 Applies a flat number to the monster aura chance calculations.
 
-## Monster Stat Specialization
+### Monster Stat Specialization
 When enabled and when a monster is spawned, it will pick 2 stats to cut and 4 stats to specialize in.
 
-## Are You A Bad Enough Dude?
+### Are You A Bad Enough Dude?
 All enemies will have shadow auras.
 
-## Fast Monsters
+### Fast Monsters
 Monster speed and reaction time will be doubled.
 
 ## Game Difficulty
