@@ -4,10 +4,10 @@ Stims are portable injected temporary stat increases. There are two forms of Sti
 # Injectors 
 Injectors are what are used to actually store the compounds for usage. Injectors can be found both in the world and by killing white aura enemies. There are 4 different injector sizes, which hold varying amounts of compounds
 
-* Small will hold 10 compounds.
-* Medium will hold 25 compounds.
-* Large will hold 50 compounds.
-* XL will hold 100 compounds.
+* **Small** will hold 10 compounds.
+* **Medium** will hold 25 compounds.
+* **Large** will hold 50 compounds.
+* **XL** will hold 100 compounds.
 # Vials 
 Vials are the items you pickup which contain the different kinds of compounds. Vials can be found by killing enemies which have auras or elsewhere in the world.
 
@@ -23,14 +23,14 @@ The Purifier vial increases the duration of the Stat Stim by 10 seconds, from th
 # Powerup Stims
 Powerup stims are vials that give various special powers for a limited duration. Unlike the Stat stims, they are unaffected by the Potency or Purifier vials, and their time is affected solely by the amount of vials put into the Stim, at 10 seconds per vial.
 
-* Indestructible vials will make you ignore all forms of damage.
-* Shadow vials will make it difficult for enemies to target you, causing them to fire in somewhat random directions. This is especially useful against enemies with bullet weapons, like Former Human Commandos.
-* Infinity vials allow weapons to be fired endlessly without consuming any ammunition.
-* Chrono vials will freeze enemies and projectiles in place, effectively making them harmless while the Powerup Stim is in effect.
-* Adrenaline vials function like much, much more potent Regeneration vials, massively boosting your HP and EP regeneration rates.
-* Gravity vials grant flight.
-* Vampire vials heal you by a percentage of the amount of damage you cause to enemies.
-* Rage vials increase your weapon speed twofold.
-* Magnetic vials slowly pull all items in the level to you.
+* **Indestructible** vials will make you ignore all forms of damage.
+* **Shadow** vials will make it difficult for enemies to target you, causing them to fire in somewhat random directions. This is especially useful against enemies with bullet weapons, like Former Human Commandos.
+* **Infinity** vials allow weapons to be fired endlessly without consuming any ammunition.
+* **Chrono** vials will freeze enemies and projectiles in place, effectively making them harmless while the Powerup Stim is in effect.
+* **Adrenaline** vials function like much, much more potent Regeneration vials, massively boosting your HP and EP regeneration rates.
+* **Gravity** vials grant flight.
+* **Vampire** vials heal you by a percentage of the amount of damage you cause to enemies.
+* **Rage** vials increase your weapon speed twofold.
+* **Magnetic** vials slowly pull all items in the level to you.
 # Detox Stims 
 A special type of stim which will completely remove all of your toxicity.
