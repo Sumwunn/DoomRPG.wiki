@@ -9,15 +9,35 @@ Below is a detailed explanation of the options and what they each do.
 Allows you to add a multiplier to all experience and rank gained.
 
 ### XP Curve
-Lets you adjust the exponential growth of the level and rank curves.
+Lets you adjust the exponential growth of the level, natural stat and rank curves.
 
-### XP Bonus Per Monster Level
-Gives you additional XP for killing monsters with higher levels.
-
-### XP Reduction Based on Skill Level
-Reduces your XP gains on higher skill levels.
+### XP based on monster health
+Lets you adjust the influence of monster's maximum HP on XP gained
+* 0: Vanilla DRPG (XP award is based on monster base maximum health)
+* 0.5: Mean of base maximum health and actual maximum health goes to XP
+* 1: All of the monster's actual maximum health goes to XP
 
 ## Monster Level/Stat System
+### Monster Level Cap
+Determines maximum level for monsters
+* 1000: Vanilla DRPG
+
+### Monster Stat Cap
+Determines maximum stat value for monsters
+* 1000: Vanilla DRPG
+
+### Monster Vitality Effect
+This option will increase health of all monsters according to their base health. So strong monsters will become even stronger.
+* 0: Monster's health is unaffected by vitality
+* 9: Vanilla DRPG (monster with 1000 vitality will have 10 times health of a base maximum)
+* 100: Monster with 1000 vitality will have 101 times health of a base maximum
+
+### Monster Health Boost
+This option adds same health to every monster (considering their vitality), so it's much more noticeable on weaker monsters.
+* 0: Vanilla DRPG (no additional HP boost)
+* 5: Every monster receives additional 5 health per vitality point
+* 10: Every monster receives additional 10 health per vitality point
+
 ### Monster Level System
 Determines how monster levels are calculated.
 
@@ -44,6 +64,9 @@ All enemies will have shadow auras.
 
 ### Fast Monsters
 Monster speed and reaction time will be doubled.
+
+### Aura settings
+Allows you to turn each feature of auras on or off.
 
 ## Game Difficulty
 ### Scale EP Costs
