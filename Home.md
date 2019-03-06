@@ -8,7 +8,7 @@ If you are downloading the master zip file, do the following
 Generally when running the mod, it's a good idea to setup a batch or shell file with all the options and extensions you want loaded. Here are a few examples of command lines for loading various configurations. Also as a general note, if you want to use the Brightmaps, load them after the base DoomRPG package so they don't get overridden by other patches/mods in the load order.
 
 ## Notes
-* Only use the versions of mods listed compatible.
+* Only use the version of mods listed compatible.
 * Colourful hell can be played with either DRLA or LegenDoom.
 * DRLA is no longer coupled with its monster pack.
 
